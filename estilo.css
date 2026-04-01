@@ -73,7 +73,7 @@ img{
     width: 25px;
 }
 
-.menu label{
+.menu-label{
     cursor: pointer;
     display: none;
 }
@@ -302,7 +302,7 @@ input{
 }
 
 @media only screen and (max-width: 480px) {
-    .menu label {
+    .menu-label {
         display: block;
     }
     
@@ -316,7 +316,7 @@ input{
         text-align: center;
     }
     
-    .navbar ul.active {
+    #menu:checked ~ .navbar ul {
         display: block;
     }
     
